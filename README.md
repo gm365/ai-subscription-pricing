@@ -7,13 +7,14 @@
 [![收录店铺](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fshuita.xyz%2Fdata%2Fmeta.json&query=%24.stats.shops&label=%E5%AE%9E%E6%97%B6%E5%B7%A1%E6%A3%80%E5%BA%97%E9%93%BA&suffix=%2B%20%E5%AE%B6&color=10B981&style=for-the-badge)](https://shuita.xyz/)
 [![在售方案](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fshuita.xyz%2Fdata%2Fmeta.json&query=%24.stats.items&label=%E7%8E%B0%E8%B4%A7%E5%9C%A8%E5%94%AE%E5%95%86%E5%93%81&suffix=%20%E4%BB%B6&color=F59E0B&style=for-the-badge)](https://shuita.xyz/)
 
-> **核心导流提示**：AI 订阅渠道价格与库存随汇率及风控政策每日波动。本仓库提供基准参照，**早晚两次更新的现货底价、单店手续费明细与 30 天价格走势，请直接访问主站：[水獭 AI 订阅比价](https://shuita.xyz/)（shuita.xyz）。**
+> **实时行情入口**：AI 订阅渠道价格与库存随汇率及风控政策波动。本仓库提供基准参照与月度归档，**每小时更新的现货底价、单店手续费明细与 30 天价格走势，请访问主站：[水獭 AI 订阅比价](https://shuita.xyz/)（shuita.xyz）。**
 
-本仓库致力于提供客观、透明的 **AI 订阅比价**、**AI 会员价格对比**、**ChatGPT/Claude 订阅价格** 及 **AI API 价格对比** 索引。数据聚合自水獭（shuita.xyz）每日两次对全网 133+ 家公开卡网、独立小铺及 Telegram 商店的实盘巡检，仅统计公开有货的店内实付价（标价 + 支付手续费），剔除 `¥0.1` 等虚假引流标价。
+本仓库整理客观、可核对的 **AI 订阅比价**、**AI 会员价格对比**、**ChatGPT / Claude / Gemini / Grok / Cursor 渠道行情**与 **AI API 价格对比**索引。数据来自水獭（shuita.xyz）对全网公开卡网与独立小铺的定时巡检，统一按人民币到手价（标价 + 最低人民币支付手续费）统计，剔除无货与引流虚标。
 
 ## 目录导航
 
 * [主流 AI 会员订阅价格对比表](#主流-ai-会员订阅价格对比表)
+* [月度价格报告与术语速查（PDF 归档）](#月度价格报告与术语速查pdf-归档)
 * [常见规格深度拆解：直充、成品号与拼车](#常见规格深度拆解直充成品号与拼车)
 * [主流大模型 API 价格对比（按百万 Tokens 计费）](#主流大模型-api-价格对比按百万-tokens-计费)
 * [在 Cursor / Claude Code 中接入实时比价 MCP](#在-cursor--claude-code-中接入实时比价-mcp)
@@ -38,6 +39,16 @@
 | **[SuperGrok / Grok Heavy](https://shuita.xyz/)** | $30 / 月起 | 约 ¥215 / 月 | **¥50.00 起**（Plus）/ **¥51.50 起**（SuperGrok）/ **¥560.00 起**（Heavy） | SuperGrok 29 家有货 / Heavy 14 家有货 | 实时接入 X（Twitter）全量信息流，SuperGrok 15x（¥336 起）与 Heavy 提供极高推理配额 | 实时舆情追踪、金融加密市场动态分析、无审查风格交互 |
 | **[Cursor](https://cursor.com/pricing)**（X 订阅体系） | Plus $8 / Premium $30 / Super $100 / Ultra $200（[官方定价](https://www.aieatingtheworld.com/articles/cursor-pricing)） | 约 ¥58 ~ ¥1,440 / 月 | 实时比价见 **[水獭](https://shuita.xyz/)** | 覆盖独享成品与代充渠道 | 内置最新 Grok 编程模型与 Cloud Agents；调用 Claude、GPT 与 Gemini 模型按 API 列表价另计 | AI 辅助全栈开发、多文件自动补全与代码审查 |
 | **[Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans)**（Basic ~ Mega） | Basic $10 / Standard $30 / Pro $60 / Mega $120（[官方定价](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans)） | 约 ¥72 ~ ¥860 / 月 | 实时比价见 **[水獭](https://shuita.xyz/)** | 支持官方年付 8 折（$8~$96/月） | Basic 含 3.3 小时 Fast GPU；Standard 及以上享无限量 Relax 模式生图；Pro 解锁隐私模式（Stealth） | 视觉设计师、电商素材生成、游戏概念原画与 AI 视频创作 |
+
+## 月度价格报告与术语速查（PDF 归档）
+
+水獭按月发布 AI 订阅渠道价格月报，并整理了发卡网商品标题高频黑话词典。以下 PDF 精简版均按 **CC BY 4.0** 开放下载与引用，完整商品表、原始 CSV 与每小时实时报价保留在主站：
+
+| 文档（PDF 下载） | 统计覆盖与核心结论 | 完整版 / 永久归档 |
+| :--- | :--- | :--- |
+| **[2026 年 10 月 AI 订阅渠道价格月报](reports/shuita-report-2026-10.pdf)** | 覆盖 **128 家**有货店铺、**56 类**商品；ChatGPT Plus 月付直充月中位价 **¥87.25**（较美区官方 -35.5%），Super Grok 月卡 **¥110**（环比 -35.3%），核心订阅 9 项下跌、2 项持平 | [完整月报与 CSV](https://shuita.xyz/report/2026-10) |
+| **[2026 年 9 月 AI 订阅渠道价格月报](reports/shuita-report-2026-09.pdf)** | 覆盖 **95 家**有货店铺、**50 类**商品；ChatGPT Plus 月付直充月中位价 **¥109.5**（较美区官方 -19.0%），ChatGPT Plus 月付成品号 **¥101.5**（环比 -32.3%） | [完整月报与 CSV](https://shuita.xyz/report/2026-09) |
+| **[AI 卡网黑话术语速查表](guides/shuita-ai-card-shop-glossary.pdf)** | 按交付方式、账号状态、有效期、质保、共享车位、渠道地区六类拆解 **46 组**高频词（直充、成品号、2FA、RT、反代、接码、质保首登、轮转车、5X/20X 等），附约 4,000 件在售标题频次与 7 组速答 | [完整词典与避坑细则](https://shuita.xyz/guide/ai-card-shop-glossary) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24435274) · [Archive](https://archive.org/details/shuita-ai-card-shop-glossary) |
 
 ## 常见规格深度拆解：直充、成品号与拼车
 
