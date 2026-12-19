@@ -6,6 +6,7 @@
 [![MCP Server](https://img.shields.io/badge/MCP_Server-ai--price--mcp-8B5CF6?style=for-the-badge)](https://mcpservers.org/servers/gm365/shuita-ai-price)
 [![收录店铺](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fshuita.xyz%2Fdata%2Fmeta.json&query=%24.stats.shops&label=%E5%AE%9E%E6%97%B6%E5%B7%A1%E6%A3%80%E5%BA%97%E9%93%BA&suffix=%2B%20%E5%AE%B6&color=10B981&style=for-the-badge)](https://shuita.xyz/)
 [![在售方案](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fshuita.xyz%2Fdata%2Fmeta.json&query=%24.stats.items&label=%E7%8E%B0%E8%B4%A7%E5%9C%A8%E5%94%AE%E5%95%86%E5%93%81&suffix=%20%E4%BB%B6&color=F59E0B&style=for-the-badge)](https://shuita.xyz/)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25411627-1682D4?style=for-the-badge)](https://doi.org/10.5281/zenodo.25411627)
 
 > **实时行情入口**：AI 订阅渠道价格与库存随汇率及风控政策波动。本仓库提供基准参照与月度归档，**每小时更新的现货底价、单店手续费明细与 30 天价格走势，请访问主站：[水獭 AI 订阅比价](https://shuita.xyz/)（shuita.xyz）。**
 
@@ -49,6 +50,8 @@
 | **[2026 年 10 月 AI 订阅渠道价格月报](reports/shuita-report-2026-10.pdf)** | 覆盖 **128 家**有货店铺、**56 类**商品；ChatGPT Plus 月付直充月中位价 **¥87.25**（较美区官方 -35.5%），Super Grok 月卡 **¥110**（环比 -35.3%），核心订阅 9 项下跌、2 项持平 | [完整月报与 CSV](https://shuita.xyz/report/2026-10) |
 | **[2026 年 9 月 AI 订阅渠道价格月报](reports/shuita-report-2026-09.pdf)** | 覆盖 **95 家**有货店铺、**50 类**商品；ChatGPT Plus 月付直充月中位价 **¥109.5**（较美区官方 -19.0%），ChatGPT Plus 月付成品号 **¥101.5**（环比 -32.3%） | [完整月报与 CSV](https://shuita.xyz/report/2026-09) |
 | **[AI 卡网黑话术语速查表](guides/shuita-ai-card-shop-glossary.pdf)** | 按交付方式、账号状态、有效期、质保、共享车位、渠道地区六类拆解 **46 组**高频词（直充、成品号、2FA、RT、反代、接码、质保首登、轮转车、5X/20X 等），附约 4,000 件在售标题频次与 7 组速答 | [完整词典与避坑细则](https://shuita.xyz/guide/ai-card-shop-glossary) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24435274) · [Archive](https://archive.org/details/shuita-ai-card-shop-glossary) |
+
+各月汇总数据（SKU 月中位价、四分位区间、月内最低、环比、对比官方价，CSV，**CC BY 4.0**）另存为开放数据集，每月追加一版：[Zenodo](https://doi.org/10.5281/zenodo.25411627) · [Hugging Face](https://huggingface.co/datasets/shuita-xyz/ai-subscription-prices) · [Kaggle](https://www.kaggle.com/datasets/shuitaxyz/ai-subscription-prices)。引用请注明 DOI：`10.5281/zenodo.25411627`（指向全部月份版本）。
 
 ## 常见规格深度拆解：直充、成品号与拼车
 
