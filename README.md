@@ -47,6 +47,7 @@
 
 | 文档（PDF 下载） | 统计覆盖与核心结论 | 完整版 / 永久归档 |
 | :--- | :--- | :--- |
+| **[2026 年 11 月 AI 订阅渠道价格月报](reports/shuita-report-2026-11.pdf)** | 覆盖 **169 家**有货店铺、**64 类**商品；ChatGPT Plus 月付直充月中位价 **¥103.75**（较美区官方 -22.1%），ChatGPT Plus 月付成品号 **¥52.8**（环比 -29.4%），核心订阅 7 项下跌、3 项上涨、1 项持平 | [完整月报与 CSV](https://shuita.xyz/report/2026-11) |
 | **[2026 年 10 月 AI 订阅渠道价格月报](reports/shuita-report-2026-10.pdf)** | 覆盖 **128 家**有货店铺、**56 类**商品；ChatGPT Plus 月付直充月中位价 **¥87.25**（较美区官方 -35.5%），Super Grok 月卡 **¥110**（环比 -35.3%），核心订阅 9 项下跌、2 项持平 | [完整月报与 CSV](https://shuita.xyz/report/2026-10) |
 | **[2026 年 9 月 AI 订阅渠道价格月报](reports/shuita-report-2026-09.pdf)** | 覆盖 **95 家**有货店铺、**50 类**商品；ChatGPT Plus 月付直充月中位价 **¥109.5**（较美区官方 -19.0%），ChatGPT Plus 月付成品号 **¥101.5**（环比 -32.3%） | [完整月报与 CSV](https://shuita.xyz/report/2026-09) |
 | **[AI 卡网黑话术语速查表](guides/shuita-ai-card-shop-glossary.pdf)** | 按交付方式、账号状态、有效期、质保、共享车位、渠道地区六类拆解 **46 组**高频词（直充、成品号、2FA、RT、反代、接码、质保首登、轮转车、5X/20X 等），附约 4,000 件在售标题频次与 7 组速答 | [完整词典与避坑细则](https://shuita.xyz/guide/ai-card-shop-glossary) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24435274) · [Archive](https://archive.org/details/shuita-ai-card-shop-glossary) |
